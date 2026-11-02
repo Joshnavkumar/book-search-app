@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Home page</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-book-open-reader"></i>
+            <h1>BookFinder</h1>
+        </div>
+        <nav class="Favourites">
+            <a href="#"><span>❤️</span>Favourites</a>
+        </nav>
+    </header>
+    <main>
+        <div class="search_container">
+            <div class="search_info">
+                <h2>Discover Your Next Read</h2>
+                <p>Search by book name,author, or genre</p>
+            </div>
+            <form class="search_form" id="search_form">
+
+                <div class="search_bar">
+
+                    <input type="text" id="book-search" name="query" aria-label="Search for books"
+                        placeholder="Search books,authors,genres..." required>
+                </div>
+                <button type="submit" class="search_button">Search Books</button>
+            </form>
+        </div>
+        <section class="results_container">
+            <div class="results_info">
+                <h2>Search</h2>
+                <p>Showing books for <span id="search-term">"Mystery"</span></p>
+            </div>
+            <div class="results_list" id="results_list">
+                <article class="book_card 1">
+                    <div class="book_image">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 class="book_title">The Silent Patient</h3>
+                    <p class="book_author"><strong>Author:</strong> Alex Michaelides</p>
+                    <p class="book_genre">Mystery</p>
+                    <a href="#" class="book_link">View Details</a>
+                </article>
+                <article class="book_card 2">
+                    <div class="book_image" style="background-color: #8B5E67;">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 class="book_title">The Silent Patient</h3>
+                    <p class="book_author"><strong>Author:</strong> Alex Michaelides</p>
+                    <p class="book_genre">Mystery</p>
+                    <a href="#" class="book_link">View Details</a>
+                </article>
+                <article class="book_card 3">
+                    <div class="book_image" style="background-color: #5B786C;">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 class="book_title">The Silent Patient</h3>
+                    <p class="book_author"><strong>Author:</strong> Alex Michaelides</p>
+                    <p class="book_genre">Mystery</p>
+                    <a href="#" class="book_link">View Details</a>
+                </article>
+                <article class="book_card 4">
+                    <div class="book_image" style="background-color: #8D7654;">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 class="book_title">The Silent Patient</h3>
+                    <p class="book_author"><strong>Author:</strong> Alex Michaelides</p>
+                    <p class="book_genre">Mystery</p>
+                    <a href="#" class="book_link">View Details</a>
+                </article>
+            </div>
+
+        </section>
+    </main>
+
+</body>
+
+</html>

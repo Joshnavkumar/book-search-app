@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F8FAFC;
+
+}
+
+header {
+    width: 100%;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.logo {
+    min-height: 80px;
+    min-width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+}
+
+.logo i {
+    font-size: 1.8rem;
+    color: #1E293B;
+}
+
+.Favourites a {
+    font-size: 1.1rem;
+    text-decoration: none;
+    color: #1E293B;
+}
+
+header {
+    border-bottom: 1px solid #CBD5E1;
+}
+
+.search_container {
+    width: 100%;
+    min-height: 350px;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 67px
+}
+
+.search_info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.search_info h2 {
+    font-size: 1.6rem;
+    color: #1E293B;
+    font-weight: bold;
+}
+
+.search_info p {
+    font-size: 1rem;
+    color: #64748B;
+    margin-top: 5px;
+}
+
+.search_form {
+    width: min(100%, 750px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.search_bar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.search_bar input {
+    width: 100%;
+    height: 50px;
+    padding: 0 15px;
+    font-size: 1rem;
+    border: 1px solid #1E293B;
+    border-radius: 12px;
+}
+
+.search_button {
+    width: 200px;
+    height: 50px;
+    background-color: #3B82F6;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.search_button:hover {
+    background-color: #2563EB;
+}
+
+.results_container {
+    width: 100%;
+    min-height: 500px;
+    padding: 30px;
+}
+
+.results_info p {
+    margin-top: 5px;
+    font-size: 1rem;
+}
+
+.results_list {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    padding: 20px
+}
+
+.book_card {
+    width: 100%;
+    min-height: 250px;
+    background-color: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.book_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.book_title {
+    font-size: 1.2rem;
+    color: #1E293B;
+    margin-bottom: 10px;
+}
+
+.book_author {
+    font-size: 0.95rem;
+    color: #64748B;
+    margin-bottom: 12px;
+}
+
+.book_genre {
+
+    width: fit-content;
+    background-color: #EFF6FF;
+    color: #2563EB;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+}
+
+.book_link:hover {
+    text-decoration: underline;
+}
+
+.book_card a {
+    text-decoration: none;
+    color: #2563EB;
+    font-weight: 600;
+}
+
+.book_image {
+    width: 100%;
+    height: 130px;
+    background-color: #526A84;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.book_image i {
+    font-size: 1.5rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width:768px) {
+    .results_list {
+        grid-template-columns: 1fr;
+        padding: 34px;
+    }
+
+    .results_container {
+        padding: 20px 16px;
+    }
+
+    .search_info {
+        text-align: center;
+    }
+
+
+}
+
+@media (max-width:480px) {
+    .results_list {
+        padding: 10px 0;
+    }
+
+    header {
+        padding: 10px 10px
+    }
+
+    .logo h1 {
+        font-size: 1.2rem;
+    }
+
+    .Favourites a {
+        font-size: 0.9rem;
+    }
+
+    .results_info {
+        margin-bottom: 10px;
+    }
+
+    .search_button {
+        width: 100%;
+    }
+}
+
+.search_bar input:focus-visible,
+.search_button:focus-visible,
+.Favourites a:focus-visible,
+.book_link:focus-visible {
+    outline: 3px solid #2563EB;
+    outline-offset: 3px;
+}
