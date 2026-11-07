@@ -130,7 +130,7 @@ header {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
-    padding: 20px
+    padding: 30px
 }
 
 .book_card {
@@ -182,16 +182,31 @@ header {
     font-weight: 600;
 }
 
+
 .book_image {
     width: 100%;
-    height: 130px;
-    background-color: #526A84;
+    height: 180px;
+    background: linear-gradient(135deg, #E2EAF3, #CBD8E8);
     margin-bottom: 15px;
     border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
+}
 
+.book_image img {
+    height: 90%;
+    width: auto;
+    max-width: 90%;
+    object-fit: contain;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(30, 41, 59, 0.2);
+}
+
+#search-term {
+    font-weight: bold;
+    font-size: 1.1rem;
 }
 
 .book_image i {
