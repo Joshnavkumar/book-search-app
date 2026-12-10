@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F8FAFC;
+    color: #1E293B;
+}
+
+header {
+    width: 100%;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.logo {
+    min-height: 80px;
+    min-width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+}
+
+.logo i {
+    font-size: 1.8rem;
+    color: #1E293B;
+}
+
+.Favourites a {
+    font-size: 1.1rem;
+    text-decoration: none;
+    color: #1E293B;
+}
+
+header {
+    border-bottom: 1px solid #CBD5E1;
+}
+
+
+.favourite_info {
+    padding: 45px 6% 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.favourite_info h1 {
+    font-size: 2.3rem;
+    font-weight: 700;
+}
+
+.favourite_info p {
+    font-size: 1.05rem;
+    color: #64748B;
+}
+
+
+
+.favourite_container {
+    width: 100%;
+    padding: 0 6% 50px;
+}
+
+.favourite_list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.favourite_card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 4px 12px rgba(30, 41, 59, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.favourite_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(30, 41, 59, 0.10);
+}
+
+
+
+.book_info {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    min-height: 190px;
+}
+
+.book_img {
+    width: 125px;
+    height: 175px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #647F9B, #526A84);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(30, 41, 59, 0.15);
+}
+
+.book_img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.book_details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding-top: 8px;
+}
+
+.book_title {
+    font-size: 1.3rem;
+    color: #1E293B;
+}
+
+.book_author {
+    font-size: 0.95rem;
+    color: #64748B;
+}
+
+.book_genre {
+    width: fit-content;
+    background-color: #EFF6FF;
+    color: #2563EB;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+.book_year {
+    font-size: 0.9rem;
+    color: #64748B;
+}
+
+
+.action_buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid #E2E8F0;
+    padding-top: 18px;
+}
+
+.view_details,
+.remove_favourite {
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.view_details {
+    background-color: #2563EB;
+    color: #FFFFFF;
+}
+
+.view_details:hover {
+    background-color: #1D4ED8;
+}
+
+.remove_favourite {
+    background-color: #FEF2F2;
+    color: #DC2626;
+    border: 1px solid #FECACA;
+}
+
+.remove_favourite:hover {
+    background-color: #FEE2E2;
+}
+
+/* Empty favourites */
+
+.empty_message {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 70px 20px;
+    color: #64748B;
+    font-size: 1.1rem;
+}
+
+/* Responsive design */
+
+@media (max-width: 950px) {
+    .favourite_list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    header {
+        padding: 0 18px;
+    }
+
+    .logo h1 {
+        font-size: 1.3rem;
+    }
+
+    .favourite_info {
+        padding: 35px 20px 20px;
+    }
+
+    .favourite_info h1 {
+        font-size: 1.8rem;
+    }
+
+    .favourite_container {
+        padding: 0 16px 35px;
+    }
+
+    .favourite_card {
+        padding: 15px;
+    }
+
+    .book_info {
+        gap: 15px;
+    }
+
+    .book_img {
+        width: 100px;
+        height: 145px;
+    }
+
+    .book_title {
+        font-size: 1.1rem;
+    }
+
+    .action_buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="details.css">
+    <title>Details</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-book-open-reader"></i>
+            <h1>BookFinder</h1>
+        </div>
+        <nav class="Favourites">
+            <a href="favourite.html"><span>❤️ </span>Favourites</a>
+        </nav>
+    </header>
+    <main>
+        <div class="back_results">
+            <a href="#" onclick="history.back(); return false;">
+                <i class="fa-solid fa-arrow-left"></i>
+                <span>Back to results</span>
+            </a>
+        </div>
+        <section class="book_info">
+            <div class="book_img">
+
+            </div>
+            <div class="book_details">
+                <h2 class="book_title"></h2>
+                <p class="book_author"></p>
+                <p class="book_genre"></p>
+                <p class="book_year"></p>
+                <button class="add_favourite"> <span>❤️</span>Add to favourite</button>
+
+            </div>
+        </section>
+        <div class="book_description">
+            <h2>Description</h2>
+            <p></p>
+        </div>
+        <table class="book_info_table">
+            <caption>Book Information</caption>
+            <tbody>
+                <tr>
+                    <th scope="row">Author</th>
+                    <td class="table_author">Unavailable</td>
+                </tr>
+                <tr>
+                    <th scope="row">Genre</th>
+                    <td class="table_genre">Unavailable</td>
+                </tr>
+                <tr>
+                    <th scope="row">Publication Year</th>
+                    <td class="table_year">Unavailable</td>
+                </tr>
+                <tr>
+                    <th scope="row">Pages</th>
+                    <td class="table_pages">Unavailable</td>
+                </tr>
+                <tr>
+                    <th scope="row">Language</th>
+                    <td class="table_language">Unavailable</td>
+                </tr>
+            </tbody>
+
+
+        </table>
+
+
+    </main>
+    <script src="details.js"></script>
+</body>
+
+</html>
